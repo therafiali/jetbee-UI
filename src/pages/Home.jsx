@@ -13,6 +13,12 @@ import warehouseIcon from "../assets/icn-warehouse.svg";
 import packingIcon from "../assets/icn-packing.svg";
 import deliveryIcon from "../assets/icn-delivery.svg";
 import handlePackageIcon from "../assets/icn-handle_package.svg";
+import dpdLogo from "../assets/carriers/dpd.svg";
+import fedexLogo from "../assets/carriers/fedex-logo.png";
+import dhlLogo from "../assets/carriers/dhl-logo.png";
+import parcelforceLogo from "../assets/carriers/parcel-force.svg";
+import evriLogo from "../assets/carriers/evri.svg";
+import royalMailLogo from "../assets/carriers/royal-mail.svg";
 
 const stats = [
   { value: "200+", label: "Countries Served" },
@@ -61,30 +67,12 @@ const services = [
 ];
 
 const partners = [
-  {
-    name: "DPD",
-    logo: "https://a.storyblok.com/f/286084646253040/62x24/b0cdc2ba2f/dpd.svg",
-  },
-  {
-    name: "FedEx",
-    logo: "https://a.storyblok.com/f/286084646253040/396x105/1f948c0403/fedex-logo.png/m/filters:format(webp)",
-  },
-  {
-    name: "DHL",
-    logo: "https://a.storyblok.com/f/286084646253040/400x200/89450bc8b7/dhl-logo.png/m/filters:format(webp)",
-  },
-  {
-    name: "Parcelforce",
-    logo: "https://a.storyblok.com/f/286084646253040/300x115/a9cbf73b3a/parcel-force.svg",
-  },
-  {
-    name: "Evri",
-    logo: "https://a.storyblok.com/f/286084646253040/54x14/d0b6b31687/evri.svg",
-  },
-  {
-    name: "Royal Mail",
-    logo: "https://a.storyblok.com/f/286084646253040/224x150/63cbf2f674/royal-mail.svg",
-  },
+  { name: "DPD", logo: dpdLogo },
+  { name: "FedEx", logo: fedexLogo },
+  { name: "DHL", logo: dhlLogo },
+  { name: "Parcelforce", logo: parcelforceLogo },
+  { name: "Evri", logo: evriLogo },
+  { name: "Royal Mail", logo: royalMailLogo },
 ];
 
 const fulfillmentSteps = [
